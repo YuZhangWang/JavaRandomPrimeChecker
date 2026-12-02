@@ -30,7 +30,7 @@
 | 原始目录 | `Java/05RandomPrimeChecker` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaRandomPrimeChecker`](https://github.com/YuZhangWang/JavaRandomPrimeChecker) |
-| 配套博客 | [Random Prime Checker](https://yuzhang.wang/project-java-random-prime-checker/) |
+| 配套博客 | [Random Prime Checker](https://yuzhang.wang/278-java-random-prime-checker/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ public class Prime
 
 ## 相关文章
 
-- 博客文章：[Random Prime Checker](https://yuzhang.wang/project-java-random-prime-checker/)
+- 博客文章：[Random Prime Checker](https://yuzhang.wang/278-java-random-prime-checker/)
 - GitHub 仓库：[JavaRandomPrimeChecker](https://github.com/YuZhangWang/JavaRandomPrimeChecker)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
